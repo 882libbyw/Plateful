@@ -1,0 +1,444 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.4">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;title&gt;Plateful | Eat Smart. Waste Less.&lt;/title&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">*{</p>
+<p class="p1">margin:0;</p>
+<p class="p1">padding:0;</p>
+<p class="p1">box-sizing:border-box;</p>
+<p class="p1">font-family:Arial, Helvetica, sans-serif;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">body{</p>
+<p class="p1">background:#0f2e33;</p>
+<p class="p1">color:white;</p>
+<p class="p1">line-height:1.6;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.container{</p>
+<p class="p1">width:90%;</p>
+<p class="p1">max-width:1100px;</p>
+<p class="p1">margin:auto;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">header{</p>
+<p class="p1">display:flex;</p>
+<p class="p1">justify-content:space-between;</p>
+<p class="p1">align-items:center;</p>
+<p class="p1">padding:20px 0;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.logo{</p>
+<p class="p1">display:flex;</p>
+<p class="p1">align-items:center;</p>
+<p class="p1">gap:10px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.logo img{</p>
+<p class="p1">width:50px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">nav a{</p>
+<p class="p1">margin-left:20px;</p>
+<p class="p1">text-decoration:none;</p>
+<p class="p1">color:white;</p>
+<p class="p1">font-weight:bold;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.hero{</p>
+<p class="p1">text-align:center;</p>
+<p class="p1">padding:80px 0;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.hero img{</p>
+<p class="p1">width:140px;</p>
+<p class="p1">margin-bottom:20px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.hero h1{</p>
+<p class="p1">font-size:3rem;</p>
+<p class="p1">margin-bottom:10px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.hero p{</p>
+<p class="p1">opacity:.8;</p>
+<p class="p1">max-width:600px;</p>
+<p class="p1">margin:auto;</p>
+<p class="p1">margin-bottom:25px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.btn{</p>
+<p class="p1">background:#ff8c2b;</p>
+<p class="p1">padding:12px 24px;</p>
+<p class="p1">border:none;</p>
+<p class="p1">border-radius:6px;</p>
+<p class="p1">font-weight:bold;</p>
+<p class="p1">cursor:pointer;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">section{</p>
+<p class="p1">padding:60px 0;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.features{</p>
+<p class="p1">background:#163c42;</p>
+<p class="p1">border-radius:10px;</p>
+<p class="p1">padding:30px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.tabs{</p>
+<p class="p1">display:flex;</p>
+<p class="p1">flex-wrap:wrap;</p>
+<p class="p1">gap:10px;</p>
+<p class="p1">margin-bottom:25px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.tab{</p>
+<p class="p1">background:#0f2e33;</p>
+<p class="p1">padding:10px 18px;</p>
+<p class="p1">border-radius:20px;</p>
+<p class="p1">cursor:pointer;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.tab.active{</p>
+<p class="p1">background:#ff8c2b;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.tabcontent{</p>
+<p class="p1">display:none;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.tabcontent.active{</p>
+<p class="p1">display:block;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">input, select{</p>
+<p class="p1">padding:10px;</p>
+<p class="p1">margin:8px 0;</p>
+<p class="p1">width:100%;</p>
+<p class="p1">border-radius:6px;</p>
+<p class="p1">border:none;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">button.small{</p>
+<p class="p1">padding:8px 14px;</p>
+<p class="p1">margin-top:8px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.list{</p>
+<p class="p1">margin-top:10px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.card{</p>
+<p class="p1">background:#0f2e33;</p>
+<p class="p1">padding:15px;</p>
+<p class="p1">border-radius:8px;</p>
+<p class="p1">margin-top:10px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.social-post{</p>
+<p class="p1">border-left:4px solid #ff8c2b;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">footer{</p>
+<p class="p1">text-align:center;</p>
+<p class="p1">padding:30px;</p>
+<p class="p1">opacity:.6;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">@media(max-width:700px){</p>
+<p class="p2"><br></p>
+<p class="p1">.hero h1{</p>
+<p class="p1">font-size:2rem;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.tabs{</p>
+<p class="p1">flex-direction:column;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="container"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;header&gt;</p>
+<p class="p1">&lt;div class="logo"&gt;</p>
+<p class="p1">&lt;img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAA..." /&gt;</p>
+<p class="p1">&lt;h2&gt;Plateful&lt;/h2&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;nav&gt;</p>
+<p class="p1">&lt;a href="#"&gt;Home&lt;/a&gt;</p>
+<p class="p1">&lt;a href="#"&gt;Features&lt;/a&gt;</p>
+<p class="p1">&lt;a href="#"&gt;Join&lt;/a&gt;</p>
+<p class="p1">&lt;/nav&gt;</p>
+<p class="p1">&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section class="hero"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAA..." /&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h1&gt;Eat Smart. Waste Less.&lt;/h1&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;p&gt;</p>
+<p class="p1">Plateful helps students reduce food waste, plan meals using ingredients they already have,</p>
+<p class="p1">and make sustainable food choices aligned with UN SDG responsible consumption.</p>
+<p class="p1">&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button class="btn"&gt;Join Early Access&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section class="features"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h2&gt;Plateful App Preview&lt;/h2&gt;</p>
+<p class="p1">&lt;p&gt;Explore how the platform works.&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="tabs"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="tab active" onclick="openTab(event,'links')"&gt;Food Links&lt;/div&gt;</p>
+<p class="p1">&lt;div class="tab" onclick="openTab(event,'ingredients')"&gt;My Ingredients&lt;/div&gt;</p>
+<p class="p1">&lt;div class="tab" onclick="openTab(event,'shops')"&gt;Supermarket&lt;/div&gt;</p>
+<p class="p1">&lt;div class="tab" onclick="openTab(event,'prefs')"&gt;Preferences&lt;/div&gt;</p>
+<p class="p1">&lt;div class="tab" onclick="openTab(event,'social')"&gt;Community&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- LINKS TAB --&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="links" class="tabcontent active"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h3&gt;Paste Recipe Links&lt;/h3&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;input id="linkInput" placeholder="Paste TikTok / Instagram / Pinterest recipe link"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button class="small" onclick="addLink()"&gt;Add Link&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="linkList" class="list"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- INGREDIENT TAB --&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="ingredients" class="tabcontent"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h3&gt;My Ingredients&lt;/h3&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;input id="ingredientName" placeholder="Ingredient name"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;input id="ingredientAmount" placeholder="Amount"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;input type="date" id="expiryDate"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button class="small" onclick="addIngredient()"&gt;Add Ingredient&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="ingredientList"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- SUPERMARKET TAB --&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="shops" class="tabcontent"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h3&gt;Supermarket Comparison&lt;/h3&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;input id="storeName" placeholder="Store name"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;input id="price" placeholder="Price"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;input id="distance" placeholder="Distance (km)"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button class="small" onclick="addStore()"&gt;Add Store&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="storeList"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- PREFERENCES --&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="prefs" class="tabcontent"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h3&gt;Diet Preferences&lt;/h3&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;label&gt;Diet Type&lt;/label&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;select&gt;</p>
+<p class="p1">&lt;option&gt;None&lt;/option&gt;</p>
+<p class="p1">&lt;option&gt;Vegetarian&lt;/option&gt;</p>
+<p class="p1">&lt;option&gt;Vegan&lt;/option&gt;</p>
+<p class="p1">&lt;option&gt;Pescatarian&lt;/option&gt;</p>
+<p class="p1">&lt;option&gt;Halal&lt;/option&gt;</p>
+<p class="p1">&lt;option&gt;Kosher&lt;/option&gt;</p>
+<p class="p1">&lt;/select&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;label&gt;Allergies&lt;/label&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;input placeholder="e.g peanuts, dairy"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;label&gt;Foods You Love&lt;/label&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;input placeholder="e.g pasta, tofu, rice"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button class="small"&gt;Save Preferences&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- SOCIAL --&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="social" class="tabcontent"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h3&gt;Student Food Community&lt;/h3&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;input id="postInput" placeholder="Share a recipe or food idea..."&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button class="small" onclick="addPost()"&gt;Post&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="postList"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;footer&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">Plateful © 2026 | Student Startup for Sustainable Food</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/footer&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">function openTab(evt, tabName){</p>
+<p class="p2"><br></p>
+<p class="p1">let tabcontent=document.getElementsByClassName("tabcontent");</p>
+<p class="p2"><br></p>
+<p class="p1">for(let i=0;i&lt;tabcontent.length;i++){</p>
+<p class="p1">tabcontent[i].classList.remove("active");</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">let tabs=document.getElementsByClassName("tab");</p>
+<p class="p2"><br></p>
+<p class="p1">for(let i=0;i&lt;tabs.length;i++){</p>
+<p class="p1">tabs[i].classList.remove("active");</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">document.getElementById(tabName).classList.add("active");</p>
+<p class="p1">evt.currentTarget.classList.add("active");</p>
+<p class="p2"><br></p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* LINKS */</p>
+<p class="p2"><br></p>
+<p class="p1">function addLink(){</p>
+<p class="p2"><br></p>
+<p class="p1">let input=document.getElementById("linkInput");</p>
+<p class="p2"><br></p>
+<p class="p1">if(input.value==="") return;</p>
+<p class="p2"><br></p>
+<p class="p1">let div=document.createElement("div");</p>
+<p class="p2"><br></p>
+<p class="p1">div.className="card";</p>
+<p class="p2"><br></p>
+<p class="p1">div.innerText=input.value;</p>
+<p class="p2"><br></p>
+<p class="p1">document.getElementById("linkList").appendChild(div);</p>
+<p class="p2"><br></p>
+<p class="p1">input.value="";</p>
+<p class="p2"><br></p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* INGREDIENTS */</p>
+<p class="p2"><br></p>
+<p class="p1">function addIngredient(){</p>
+<p class="p2"><br></p>
+<p class="p1">let name=document.getElementById("ingredientName").value;</p>
+<p class="p2"><br></p>
+<p class="p1">let amount=document.getElementById("ingredientAmount").value;</p>
+<p class="p2"><br></p>
+<p class="p1">let date=document.getElementById("expiryDate").value;</p>
+<p class="p2"><br></p>
+<p class="p1">if(name==="") return;</p>
+<p class="p2"><br></p>
+<p class="p1">let div=document.createElement("div");</p>
+<p class="p2"><br></p>
+<p class="p1">div.className="card";</p>
+<p class="p2"><br></p>
+<p class="p1">div.innerHTML="&lt;b&gt;"+name+"&lt;/b&gt;&lt;br&gt;Amount: "+amount+"&lt;br&gt;Expiry: "+date;</p>
+<p class="p2"><br></p>
+<p class="p1">document.getElementById("ingredientList").appendChild(div);</p>
+<p class="p2"><br></p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* STORES */</p>
+<p class="p2"><br></p>
+<p class="p1">function addStore(){</p>
+<p class="p2"><br></p>
+<p class="p1">let store=document.getElementById("storeName").value;</p>
+<p class="p2"><br></p>
+<p class="p1">let price=document.getElementById("price").value;</p>
+<p class="p2"><br></p>
+<p class="p1">let distance=document.getElementById("distance").value;</p>
+<p class="p2"><br></p>
+<p class="p1">if(store==="") return;</p>
+<p class="p2"><br></p>
+<p class="p1">let div=document.createElement("div");</p>
+<p class="p2"><br></p>
+<p class="p1">div.className="card";</p>
+<p class="p2"><br></p>
+<p class="p1">div.innerHTML="&lt;b&gt;"+store+"&lt;/b&gt;&lt;br&gt;Price: "+price+"&lt;br&gt;Distance: "+distance+" km";</p>
+<p class="p2"><br></p>
+<p class="p1">document.getElementById("storeList").appendChild(div);</p>
+<p class="p2"><br></p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* SOCIAL POSTS */</p>
+<p class="p2"><br></p>
+<p class="p1">function addPost(){</p>
+<p class="p2"><br></p>
+<p class="p1">let text=document.getElementById("postInput").value;</p>
+<p class="p2"><br></p>
+<p class="p1">if(text==="") return;</p>
+<p class="p2"><br></p>
+<p class="p1">let div=document.createElement("div");</p>
+<p class="p2"><br></p>
+<p class="p1">div.className="card social-post";</p>
+<p class="p2"><br></p>
+<p class="p1">div.innerText=text;</p>
+<p class="p2"><br></p>
+<p class="p1">document.getElementById("postList").appendChild(div);</p>
+<p class="p2"><br></p>
+<p class="p1">document.getElementById("postInput").value="";</p>
+<p class="p2"><br></p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
